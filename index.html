@@ -529,6 +529,14 @@ section { padding: 100px 60px; }
 
 .proj-btn-live:hover { background: var(--sky); color: #000; }
 
+.proj-btn-yt {
+  background: rgba(255,60,60,0.1);
+  border: 1px solid rgba(255,90,90,0.55);
+  color: #ff8080;
+}
+
+.proj-btn-yt:hover { background: #e62117; border-color: #e62117; color: #fff; }
+
 /* ─── CERTIFICATIONS ─── */
 .cert-list {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
@@ -916,7 +924,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
         <a class="btn-outline" href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
       </div>
       <div class="hero-stats">
-        <div class="stat-item"><div class="stat-num" id="projCount">15+</div><div class="stat-label">Projects</div></div>
+        <div class="stat-item"><div class="stat-num" id="projCount">25+</div><div class="stat-label">Projects</div></div>
         <div class="stat-item"><div class="stat-num">IBM</div><div class="stat-label">Certified</div></div>
         <div class="stat-item"><div class="stat-num">Top-13</div><div class="stat-label">Pitch Finalist</div></div>
       </div>
@@ -1188,6 +1196,8 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
         </div>
         <div class="project-links">
           <a class="proj-btn proj-btn-live" href="https://cash-cram.vercel.app/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=OZWqHAVDWlE" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/CashCram" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
       </div>
 
@@ -1219,6 +1229,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
         </div>
         <div class="project-links">
           <a class="proj-btn proj-btn-live" href="https://tcp-tau.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=5fT8TMpJvjI" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
           <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/TCP" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
       </div>
@@ -1235,12 +1246,200 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
           <span class="tech-chip">Docker</span>
         </div>
         <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://kasi-grid.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=mZ9strBdlQM" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
           <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Kasi-Grid" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-number">06</div>
+        <div class="project-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="project-title">My Teacher</div>
+        <div class="project-desc">Study companion for a BSc IT degree: a daily plan weighted towards the next exam, maths practice with computer-checked answers, quizzes, spaced-repetition flashcards, and a tutor that answers from the student's own textbooks and cites the page. Optional local AI through Ollama, and it installs as an app that works offline.</div>
+        <div class="project-tech">
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">Node.js</span>
+          <span class="tech-chip">Supabase</span>
+          <span class="tech-chip">Ollama</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://my-teacher-tau.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=BJqzxGVfRkU" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/MyTeacher" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">07</div>
+        <div class="project-icon"><i class="fa-solid fa-truck-monster"></i></div>
+        <div class="project-title">Ironvane</div>
+        <div class="project-desc">Predictive maintenance for haul truck fleets. A Weibull survival model with calibrated probabilities estimates each component's chance of failing in the next N hours and how much life it has left, backed by a dashboard, an authenticated ingestion API and background retraining. The live demo runs on a simulated fleet.</div>
+        <div class="project-tech">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">FastAPI</span>
+          <span class="tech-chip">SciPy</span>
+          <span class="tech-chip">Survival Analysis</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://ironvane.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=cUvo_DKt_Y8" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Ironvane" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">08</div>
+        <div class="project-icon"><i class="fa-solid fa-person-running"></i></div>
+        <div class="project-title">Athlete Readiness Lab</div>
+        <div class="project-desc">Turns daily athlete monitoring data into a green, amber or red morning readiness report using training load, heart-rate variability, wellness and sleep. Also reads watch and chest-strap exports, and analyses movement from motion-capture data and phone video. The demo squad is simulated.</div>
+        <div class="project-tech">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">Streamlit</span>
+          <span class="tech-chip">Plotly</span>
+          <span class="tech-chip">Sports Science</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://sportscience.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=JjIN1uIu4Pk" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/SportScience" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">09</div>
+        <div class="project-icon"><i class="fa-solid fa-video"></i></div>
+        <div class="project-title">Touch Tracker</div>
+        <div class="project-desc">Football stats from phone video for small teams: estimated touches, passes, time on the ball, heatmaps and movement, using YOLO object detection. Runs on the user's own computer, so match footage is never uploaded.</div>
+        <div class="project-tech">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">YOLO</span>
+          <span class="tech-chip">OpenCV</span>
+          <span class="tech-chip">Streamlit</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=zonLPIdqXho" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Touch-Tracker" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">10</div>
+        <div class="project-icon"><i class="fa-solid fa-temperature-high"></i></div>
+        <div class="project-title">Heat Watch</div>
+        <div class="project-desc">Prototype that combines wearable data (heart rate, HRV, skin temperature) with underground temperatures to flag workers heading towards heat exhaustion. Control-room dashboard with a time-to-threshold forecast, alert log, role-based access and live monitoring. Not a validated medical or safety device.</div>
+        <div class="project-tech">
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">Node.js</span>
+          <span class="tech-chip">Wearable Data</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=mUxW7BYYYH8" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Heat-Watch" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">11</div>
+        <div class="project-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+        <div class="project-title">AcmeHR</div>
+        <div class="project-desc">Workforce and safety management system for a mining operation: leave and shift approvals, incident reporting, PPE, medical fitness, training certificates, KPI appraisals and a drag-and-drop workflow builder. Seven role-based views, with a companion mobile app.</div>
+        <div class="project-tech">
+          <span class="tech-chip">ASP.NET Core</span>
+          <span class="tech-chip">C#</span>
+          <span class="tech-chip">React</span>
+          <span class="tech-chip">TypeScript</span>
+          <span class="tech-chip">PostgreSQL</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=oDPH2QOck2I" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/ACE" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">12</div>
+        <div class="project-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+        <div class="project-title">Sebenza</div>
+        <div class="project-desc">Gate-verified attendance and pay for domestic workers on South African residential estates. Turns estate gate logs into verified shifts, then into payslips built around minimum wage and UIF rules, with separate views for households, workers and estate managers.</div>
+        <div class="project-tech">
+          <span class="tech-chip">Next.js</span>
+          <span class="tech-chip">TypeScript</span>
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">Drizzle ORM</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=Ui9ouhg9P_M" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">13</div>
+        <div class="project-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <div class="project-title">Stake Circles</div>
+        <div class="project-desc">Habit-accountability app for groups of 3 to 8 friends. Each member commits to a weekly habit with a small stake: hit the target and keep it, or miss it and the stake goes to the circle's chosen charity. Weeks settle automatically through Cloud Functions.</div>
+        <div class="project-tech">
+          <span class="tech-chip">React</span>
+          <span class="tech-chip">TypeScript</span>
+          <span class="tech-chip">Firebase</span>
+          <span class="tech-chip">PWA</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/shorts/bKJvZq4keJA" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">14</div>
+        <div class="project-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div class="project-title">CoachKit</div>
+        <div class="project-desc">SMME coaching platform built on one expert's development method: a growth check for business owners, an AI-assisted workspace for coaches to prepare, log and follow up sessions, and an expert view with the playbook, flagged sessions and pilot results. Each role signs in to its own view.</div>
+        <div class="project-tech">
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">Node.js</span>
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">LLM Integration</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://coachkit-peach.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">15</div>
+        <div class="project-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+        <div class="project-title">Mulanga</div>
+        <div class="project-desc">Christian covenant app for couples. Two people share one private space with a signed covenant, daily check-ins, a weekly review, shared goals, a daily Bible verse and games for two. Installs on phones, with accounts, sync and notifications.</div>
+        <div class="project-tech">
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">Supabase</span>
+          <span class="tech-chip">Three.js</span>
+          <span class="tech-chip">PWA</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-live" href="https://mulanga.vercel.app" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Mulanga" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">16</div>
+        <div class="project-icon"><i class="fa-solid fa-cubes"></i></div>
+        <div class="project-title">Orebody Grade Interpolator</div>
+        <div class="project-desc">Browser app that turns drillhole assays into an interactive 3D block model using inverse distance weighting or ordinary kriging, with variogram fitting, cutoff slicing, grade-tonnage curves and leave-one-out validation. A single file, with CSV import and export.</div>
+        <div class="project-tech">
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">Three.js</span>
+          <span class="tech-chip">Geostatistics</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=XMvUWtgFWCM" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
+          <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/Interpolator" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">17</div>
         <div class="project-icon"><i class="fa-solid fa-dna"></i></div>
         <div class="project-title">VariantPrior</div>
         <div class="project-desc">Rare-disease variant prioritisation: parses a VCF, annotates variants with live ClinVar, gnomAD and Ensembl VEP data, and ranks them against a patient's HPO phenotype terms using ontology-aware similarity and zygosity evidence. Available as a CLI, API and web UI.</div>
@@ -1255,7 +1454,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">07</div>
+        <div class="project-number">18</div>
         <div class="project-icon"><i class="fa-solid fa-lungs"></i></div>
         <div class="project-title">TB Screening Triage</div>
         <div class="project-desc">DenseNet121 CNN that flags chest X-rays for priority radiologist review. Threshold tuned for 95% sensitivity, Grad-CAM overlays explain each flag, and shortcut learning from dataset source artefacts was identified and tested with a cross-source holdout.</div>
@@ -1265,12 +1464,13 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
           <span class="tech-chip">Computer Vision</span>
         </div>
         <div class="project-links">
+          <a class="proj-btn proj-btn-yt" href="https://www.youtube.com/watch?v=M7wzZNnxgRw" target="_blank"><i class="fa-brands fa-youtube"></i> Walkthrough</a>
           <a class="proj-btn proj-btn-gh" href="https://github.com/Unsolvedstar/TB-Triage" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
       </div>
 
       <div class="project-card">
-        <div class="project-number">08</div>
+        <div class="project-number">19</div>
         <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
         <div class="project-title">Fraud Detection System</div>
         <div class="project-desc">Anomaly detection system for financial fraud. Built an interactive ML dashboard for real-time predictions using classification algorithms on transaction data.</div>
@@ -1287,7 +1487,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">09</div>
+        <div class="project-number">20</div>
         <div class="project-icon"><i class="fa-solid fa-chart-bar"></i></div>
         <div class="project-title">Unemployment Risk Estimator</div>
         <div class="project-desc">ML model predicting unemployment risk factors for South African youth. Full pipeline: data preprocessing, feature engineering, EDA, and deployed Streamlit app.</div>
@@ -1304,7 +1504,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">10</div>
+        <div class="project-number">21</div>
         <div class="project-icon"><i class="fa-solid fa-futbol"></i></div>
         <div class="project-title">Football Score Predictor</div>
         <div class="project-desc">Predictive sports analytics model analysing historical match data to forecast football results. Interactive prediction system with full deployment.</div>
@@ -1321,7 +1521,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">11</div>
+        <div class="project-number">22</div>
         <div class="project-icon"><i class="fa-solid fa-credit-card"></i></div>
         <div class="project-title">Credit Card Approval Model</div>
         <div class="project-desc">Binary classifier that predicts whether a credit card application is approved from applicant age, income, credit score, loan amount, employment, housing and existing-card data. Compares Logistic Regression and Random Forest in a scikit-learn pipeline (scaling and encoding), evaluated on accuracy, precision, recall, F1 and ROC AUC, and finishes with a presentation deck explaining the findings to a business audience.</div>
@@ -1337,7 +1537,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">12</div>
+        <div class="project-number">23</div>
         <div class="project-icon"><i class="fa-solid fa-lightbulb"></i></div>
         <div class="project-title">Mental Health & Loadshedding</div>
         <div class="project-desc">Interactive analysis of how daily loadshedding hours relate to stress, sleep disruption and anxiety episodes across South African provinces. Explores coping mechanisms, work-from-home status and access to mental health support in a Plotly-driven notebook, surfacing which groups carry the heaviest burden when the power goes out.</div>
@@ -1353,7 +1553,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">13</div>
+        <div class="project-number">24</div>
         <div class="project-icon"><i class="fa-solid fa-globe-africa"></i></div>
         <div class="project-title">SA Economic Data Analysis</div>
         <div class="project-desc">Time-series study of South Africa's economy from 2018 to 2023 covering GDP growth, unemployment, inflation, the repo rate, the rand/dollar exchange rate, debt-to-GDP and consumer confidence. Tests stationarity with the Augmented Dickey-Fuller test, fits Holt-Winters exponential smoothing and linear regression forecasts, and reports MAE and RMSE against actuals.</div>
@@ -1370,7 +1570,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">14</div>
+        <div class="project-number">25</div>
         <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
         <div class="project-title">Mindscope</div>
         <div class="project-desc">Machine learning model that predicts whether a young South African may need mental health support, from age group, province, education, unemployment, internet access, financial stress, exposure to violence and social support. Random Forest outperformed Logistic Regression at roughly 82% accuracy and highlighted financial stress, social support and violence exposure as key risk factors, laying the groundwork for a Streamlit app.</div>
@@ -1386,7 +1586,7 @@ footer { background: linear-gradient(180deg, transparent, rgba(0,84,160,.12)); }
       </div>
 
       <div class="project-card">
-        <div class="project-number">15</div>
+        <div class="project-number">26</div>
         <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
         <div class="project-title">Smart Investment Portfolio Optimizer</div>
         <div class="project-desc">Portfolio optimisation tool that uses modern portfolio theory to find the maximum-Sharpe-ratio and minimum-volatility allocations across AAPL, MSFT, GOOGL, AMZN and TSLA with SciPy. Adds ARIMA and Prophet forecasting and seasonal decomposition of price history to compare expected return against risk.</div>
